@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T21:25:46.787797+00:00",
- "snapshots": 14,
+ "generated_at": "2026-12-02T05:47:30.910909+00:00",
+ "snapshots": 15,
  "rounds_tracked": 12,
  "window": 3,
  "tier_split_price": 18.5,
@@ -876,7 +876,7 @@
    "type": "constructor",
    "team": null,
    "price": 19.2,
-   "season_points": 664.0,
+   "season_points": 674.0,
    "picked_pct": 33.0,
    "tier": "A",
    "last_delta": 0.3,
