@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T17:13:27.471060+00:00",
- "snapshots": 16,
- "rounds_tracked": 13,
+ "generated_at": "2026-12-06T17:09:08.531795+00:00",
+ "snapshots": 17,
+ "rounds_tracked": 14,
  "window": 3,
  "tier_split_price": 18.5,
  "learned": {
   "A": {
-   "samples": 129,
+   "samples": 142,
    "groups": [
     {
      "delta": -0.3,
@@ -22,7 +22,7 @@
     },
     {
      "delta": 0.0,
-     "n": 76,
+     "n": 89,
      "min_metric": -0.296,
      "max_metric": 1.707
     },
@@ -69,11 +69,11 @@
      "metric": 0.718
     }
    ],
-   "overlaps": 121,
+   "overlaps": 134,
    "usable": false
   },
   "B": {
-   "samples": 256,
+   "samples": 279,
    "groups": [
     {
      "delta": -0.6,
@@ -95,7 +95,7 @@
     },
     {
      "delta": 0.0,
-     "n": 168,
+     "n": 191,
      "min_metric": -4.111,
      "max_metric": 3.722
     },
@@ -149,7 +149,7 @@
      "metric": 0.733
     }
    ],
-   "overlaps": 343,
+   "overlaps": 380,
    "usable": false
   }
  },
@@ -184,22 +184,13 @@
    "type": "constructor",
    "team": null,
    "price": 34.0,
-   "season_points": 1254.0,
+   "season_points": 1289.0,
    "picked_pct": 9.0,
    "tier": "A",
    "last_delta": 0.0,
-   "last_points": 27.0,
+   "last_points": 35.0,
    "total_change": 1.6,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 28.0,
-     "price_before": 32.7,
-     "price_after": 33.0,
-     "delta": 0.3,
-     "ppm": 0.856269113149847
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -280,6 +271,15 @@
      "price_after": 34.0,
      "delta": 0.0,
      "ppm": 0.7941176470588235
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 35.0,
+     "price_before": 34.0,
+     "price_after": 34.0,
+     "delta": 0.0,
+     "ppm": 1.0294117647058822
     }
    ],
    "price_series": [
@@ -329,20 +329,20 @@
    "needed": [
     {
      "for_delta": -0.1,
-     "points": 25.2
+     "points": -0.8
     },
     {
      "for_delta": 0.1,
-     "points": 55.8
+     "points": 29.8
     },
     {
      "for_delta": 0.3,
-     "points": 86.4
+     "points": 60.4
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 1.0596,
+    "prev_ppm_sum": 1.8235,
     "n": 3,
     "bounds": [
      0.6,
@@ -363,22 +363,13 @@
    "type": "constructor",
    "team": null,
    "price": 34.0,
-   "season_points": 1751.0,
+   "season_points": 1773.0,
    "picked_pct": 36.0,
    "tier": "A",
    "last_delta": 0.0,
-   "last_points": 27.0,
+   "last_points": 22.0,
    "total_change": 0.0,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 32.0,
-     "price_before": 34.0,
-     "price_after": 34.0,
-     "delta": 0.0,
-     "ppm": 0.9411764705882353
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -459,6 +450,15 @@
      "price_after": 34.0,
      "delta": 0.0,
      "ppm": 0.7941176470588235
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 22.0,
+     "price_before": 34.0,
+     "price_after": 34.0,
+     "delta": 0.0,
+     "ppm": 0.6470588235294118
     }
    ],
    "price_series": [
@@ -484,20 +484,20 @@
    "needed": [
     {
      "for_delta": -0.1,
-     "points": 6.2
+     "points": 12.2
     },
     {
      "for_delta": 0.1,
-     "points": 36.8
+     "points": 42.8
     },
     {
      "for_delta": 0.3,
-     "points": 67.4
+     "points": 73.4
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 1.6176,
+    "prev_ppm_sum": 1.4412,
     "n": 3,
     "bounds": [
      0.6,
@@ -518,22 +518,13 @@
    "type": "constructor",
    "team": null,
    "price": 33.9,
-   "season_points": 1183.0,
+   "season_points": 1219.0,
    "picked_pct": 10.0,
    "tier": "A",
    "last_delta": 0.0,
-   "last_points": 20.0,
+   "last_points": 36.0,
    "total_change": 1.6,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 41.0,
-     "price_before": 32.4,
-     "price_after": 32.7,
-     "delta": 0.3,
-     "ppm": 1.2654320987654322
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -614,6 +605,15 @@
      "price_after": 33.9,
      "delta": 0.0,
      "ppm": 0.5899705014749262
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 36.0,
+     "price_before": 33.9,
+     "price_after": 33.9,
+     "delta": 0.0,
+     "ppm": 1.0619469026548674
     }
    ],
    "price_series": [
@@ -663,20 +663,20 @@
    "needed": [
     {
      "for_delta": -0.1,
-     "points": 38.0
+     "points": 5.0
     },
     {
      "for_delta": 0.1,
-     "points": 68.5
+     "points": 35.5
     },
     {
      "for_delta": 0.3,
-     "points": 99.0
+     "points": 66.0
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 0.6793,
+    "prev_ppm_sum": 1.6519,
     "n": 3,
     "bounds": [
      0.6,
@@ -697,22 +697,13 @@
    "type": "constructor",
    "team": null,
    "price": 29.7,
-   "season_points": 1427.0,
+   "season_points": 1442.0,
    "picked_pct": 39.0,
    "tier": "A",
    "last_delta": 0.0,
-   "last_points": 18.0,
+   "last_points": 15.0,
    "total_change": 1.8,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 58.0,
-     "price_before": 28.2,
-     "price_after": 28.5,
-     "delta": 0.3,
-     "ppm": 2.0567375886524824
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -793,6 +784,15 @@
      "price_after": 29.7,
      "delta": 0.0,
      "ppm": 0.6060606060606061
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 15.0,
+     "price_before": 29.7,
+     "price_after": 29.7,
+     "delta": 0.0,
+     "ppm": 0.5050505050505051
     }
    ],
    "price_series": [
@@ -842,20 +842,20 @@
    "needed": [
     {
      "for_delta": -0.1,
-     "points": 39.5
+     "points": 20.5
     },
     {
      "for_delta": 0.1,
-     "points": 66.2
+     "points": 47.2
     },
     {
      "for_delta": 0.3,
-     "points": 93.0
+     "points": 73.9
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 0.47,
+    "prev_ppm_sum": 1.1111,
     "n": 3,
     "bounds": [
      0.6,
@@ -876,22 +876,13 @@
    "type": "constructor",
    "team": null,
    "price": 19.2,
-   "season_points": 687.0,
+   "season_points": 664.0,
    "picked_pct": 33.0,
    "tier": "A",
    "last_delta": 0.0,
-   "last_points": 13.0,
+   "last_points": -23.0,
    "total_change": 3.3,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 18.0,
-     "price_before": 16.5,
-     "price_after": 17.1,
-     "delta": 0.6,
-     "ppm": 1.0909090909090908
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -972,6 +963,15 @@
      "price_after": 19.2,
      "delta": 0.0,
      "ppm": 0.6770833333333334
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": -23.0,
+     "price_before": 19.2,
+     "price_after": 19.2,
+     "delta": 0.0,
+     "ppm": -1.1979166666666667
     }
    ],
    "price_series": [
@@ -1021,20 +1021,20 @@
    "needed": [
     {
      "for_delta": -0.1,
-     "points": 5.3
+     "points": 44.6
     },
     {
      "for_delta": 0.1,
-     "points": 22.6
+     "points": 61.8
     },
     {
      "for_delta": 0.3,
-     "points": 39.9
+     "points": 79.1
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 1.5236,
+    "prev_ppm_sum": -0.5208,
     "n": 3,
     "bounds": [
      0.6,
@@ -1055,22 +1055,13 @@
    "type": "constructor",
    "team": null,
    "price": 18.8,
-   "season_points": 469.0,
+   "season_points": 475.0,
    "picked_pct": 7.0,
    "tier": "A",
    "last_delta": 0.0,
-   "last_points": 3.0,
+   "last_points": 6.0,
    "total_change": -0.3,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": -15.0,
-     "price_before": 18.8,
-     "price_after": 18.5,
-     "delta": -0.3,
-     "ppm": -0.7978723404255319
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -1151,6 +1142,15 @@
      "price_after": 18.8,
      "delta": 0.0,
      "ppm": 0.15957446808510636
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 6.0,
+     "price_before": 18.8,
+     "price_after": 18.8,
+     "delta": 0.0,
+     "ppm": 0.3191489361702127
     }
    ],
    "price_series": [
@@ -1200,20 +1200,20 @@
    "needed": [
     {
      "for_delta": -0.1,
-     "points": 30.8
+     "points": 24.8
     },
     {
      "for_delta": 0.1,
-     "points": 47.8
+     "points": 41.8
     },
     {
      "for_delta": 0.3,
-     "points": 64.7
+     "points": 58.7
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 0.1596,
+    "prev_ppm_sum": 0.4787,
     "n": 3,
     "bounds": [
      0.6,
@@ -1234,22 +1234,13 @@
    "type": "constructor",
    "team": null,
    "price": 13.4,
-   "season_points": 385.0,
+   "season_points": 365.0,
    "picked_pct": 21.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 3.0,
+   "last_points": -20.0,
    "total_change": 3.6,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 26.0,
-     "price_before": 10.4,
-     "price_after": 11.0,
-     "delta": 0.6,
-     "ppm": 2.5
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -1330,6 +1321,15 @@
      "price_after": 13.4,
      "delta": 0.0,
      "ppm": 0.22388059701492538
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": -20.0,
+     "price_before": 13.4,
+     "price_after": 13.4,
+     "delta": 0.0,
+     "ppm": -1.4925373134328357
     }
    ],
    "price_series": [
@@ -1379,20 +1379,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 20.1
+     "points": 41.1
     },
     {
      "for_delta": 0.2,
-     "points": 32.1
+     "points": 53.2
     },
     {
      "for_delta": 0.6,
-     "points": 44.2
+     "points": 65.2
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 0.302,
+    "prev_ppm_sum": -1.2687,
     "n": 3,
     "bounds": [
      0.6,
@@ -1413,22 +1413,13 @@
    "type": "constructor",
    "team": null,
    "price": 13.2,
-   "season_points": 260.0,
+   "season_points": 261.0,
    "picked_pct": 9.0,
    "tier": "B",
    "last_delta": 0.0,
    "last_points": 1.0,
    "total_change": 0.0,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 12.0,
-     "price_before": 12.6,
-     "price_after": 12.0,
-     "delta": -0.6,
-     "ppm": 0.9523809523809524
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -1509,6 +1500,15 @@
      "price_after": 13.2,
      "delta": 0.0,
      "ppm": 0.07575757575757576
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 1.0,
+     "price_before": 13.2,
+     "price_after": 13.2,
+     "delta": 0.0,
+     "ppm": 0.07575757575757576
     }
    ],
    "price_series": [
@@ -1558,20 +1558,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 9.4
+     "points": 21.8
     },
     {
      "for_delta": 0.2,
-     "points": 21.2
+     "points": 33.6
     },
     {
      "for_delta": 0.6,
-     "points": 33.1
+     "points": 45.5
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 1.0903,
+    "prev_ppm_sum": 0.1515,
     "n": 3,
     "bounds": [
      0.6,
@@ -1592,22 +1592,13 @@
    "type": "constructor",
    "team": null,
    "price": 11.8,
-   "season_points": 331.0,
+   "season_points": 339.0,
    "picked_pct": 23.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 1.0,
+   "last_points": 8.0,
    "total_change": 0.4,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": -4.0,
-     "price_before": 12.0,
-     "price_after": 12.6,
-     "delta": 0.6,
-     "ppm": -0.3333333333333333
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -1688,6 +1679,15 @@
      "price_after": 11.8,
      "delta": 0.0,
      "ppm": 0.0847457627118644
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 8.0,
+     "price_before": 11.8,
+     "price_after": 11.8,
+     "delta": 0.0,
+     "ppm": 0.6779661016949152
     }
    ],
    "price_series": [
@@ -1737,20 +1737,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": -3.4
+     "points": 12.2
     },
     {
      "for_delta": 0.2,
-     "points": 7.3
+     "points": 22.9
     },
     {
      "for_delta": 0.6,
-     "points": 17.9
+     "points": 33.5
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 2.0847,
+    "prev_ppm_sum": 0.7627,
     "n": 3,
     "bounds": [
      0.6,
@@ -1771,22 +1771,13 @@
    "type": "constructor",
    "team": null,
    "price": 3.0,
-   "season_points": -104.0,
+   "season_points": -121.0,
    "picked_pct": 9.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": -1.0,
+   "last_points": -17.0,
    "total_change": 0.0,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": -17.0,
-     "price_before": 3.0,
-     "price_after": 3.0,
-     "delta": 0.0,
-     "ppm": -5.666666666666667
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -1867,6 +1858,15 @@
      "price_after": 3.0,
      "delta": 0.0,
      "ppm": -0.3333333333333333
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": -17.0,
+     "price_before": 3.0,
+     "price_after": 3.0,
+     "delta": 0.0,
+     "ppm": -5.666666666666667
     }
    ],
    "price_series": [
@@ -1892,20 +1892,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": -0.6
+     "points": 23.4
     },
     {
      "for_delta": 0.2,
-     "points": 2.1
+     "points": 26.1
     },
     {
      "for_delta": 0.6,
-     "points": 4.8
+     "points": 28.8
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 2.0,
+    "prev_ppm_sum": -6.0,
     "n": 3,
     "bounds": [
      0.6,
@@ -1926,22 +1926,13 @@
    "type": "constructor",
    "team": null,
    "price": 3.0,
-   "season_points": -111.0,
+   "season_points": -106.0,
    "picked_pct": 4.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": -1.0,
+   "last_points": 5.0,
    "total_change": -2.1,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 16.0,
-     "price_before": 4.5,
-     "price_after": 5.1,
-     "delta": 0.6,
-     "ppm": 3.5555555555555554
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -2022,6 +2013,15 @@
      "price_after": 3.0,
      "delta": 0.0,
      "ppm": -0.3333333333333333
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 5.0,
+     "price_before": 3.0,
+     "price_after": 3.0,
+     "delta": 0.0,
+     "ppm": 1.6666666666666667
     }
    ],
    "price_series": [
@@ -2071,20 +2071,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 40.0
+     "points": 1.4
     },
     {
      "for_delta": 0.2,
-     "points": 42.7
+     "points": 4.1
     },
     {
      "for_delta": 0.6,
-     "points": 45.4
+     "points": 6.8
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": -11.5455,
+    "prev_ppm_sum": 1.3333,
     "n": 3,
     "bounds": [
      0.6,
@@ -2105,22 +2105,13 @@
    "type": "driver",
    "team": "Red Bull Racing",
    "price": 29.7,
-   "season_points": 716.0,
+   "season_points": 764.0,
    "picked_pct": 22.0,
    "tier": "A",
    "last_delta": 0.0,
-   "last_points": 7.0,
+   "last_points": 48.0,
    "total_change": 1.8,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 18.0,
-     "price_before": 28.2,
-     "price_after": 28.5,
-     "delta": 0.3,
-     "ppm": 0.6382978723404256
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -2201,6 +2192,15 @@
      "price_after": 29.7,
      "delta": 0.0,
      "ppm": 0.2356902356902357
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 48.0,
+     "price_before": 29.7,
+     "price_after": 29.7,
+     "delta": 0.0,
+     "ppm": 1.6161616161616161
     }
    ],
    "price_series": [
@@ -2250,20 +2250,20 @@
    "needed": [
     {
      "for_delta": -0.1,
-     "points": 47.5
+     "points": -1.5
     },
     {
      "for_delta": 0.1,
-     "points": 74.2
+     "points": 25.2
     },
     {
      "for_delta": 0.3,
-     "points": 100.9
+     "points": 51.9
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 0.2017,
+    "prev_ppm_sum": 1.8519,
     "n": 3,
     "bounds": [
      0.6,
@@ -2284,22 +2284,13 @@
    "type": "driver",
    "team": "Mercedes",
    "price": 28.0,
-   "season_points": 869.0,
+   "season_points": 883.0,
    "picked_pct": 37.0,
    "tier": "A",
    "last_delta": 0.0,
-   "last_points": 9.0,
+   "last_points": 14.0,
    "total_change": 1.0,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 26.0,
-     "price_before": 27.1,
-     "price_after": 27.4,
-     "delta": 0.3,
-     "ppm": 0.959409594095941
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -2380,6 +2371,15 @@
      "price_after": 28.0,
      "delta": 0.0,
      "ppm": 0.32142857142857145
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 14.0,
+     "price_before": 28.0,
+     "price_after": 28.0,
+     "delta": 0.0,
+     "ppm": 0.5
     }
    ],
    "price_series": [
@@ -2429,20 +2429,20 @@
    "needed": [
     {
      "for_delta": -0.1,
-     "points": 29.3
+     "points": 27.4
     },
     {
      "for_delta": 0.1,
-     "points": 54.5
+     "points": 52.6
     },
     {
      "for_delta": 0.3,
-     "points": 79.7
+     "points": 77.8
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 0.7546,
+    "prev_ppm_sum": 0.8214,
     "n": 3,
     "bounds": [
      0.6,
@@ -2463,22 +2463,13 @@
    "type": "driver",
    "team": "Mercedes",
    "price": 27.2,
-   "season_points": 539.0,
+   "season_points": 547.0,
    "picked_pct": 21.0,
    "tier": "A",
    "last_delta": 0.0,
    "last_points": 8.0,
    "total_change": -0.8,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 4.0,
-     "price_before": 27.9,
-     "price_after": 27.6,
-     "delta": -0.3,
-     "ppm": 0.14336917562724016
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -2559,6 +2550,15 @@
      "price_after": 27.2,
      "delta": 0.0,
      "ppm": 0.29411764705882354
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 8.0,
+     "price_before": 27.2,
+     "price_after": 27.2,
+     "delta": 0.0,
+     "ppm": 0.29411764705882354
     }
    ],
    "price_series": [
@@ -2608,20 +2608,20 @@
    "needed": [
     {
      "for_delta": -0.1,
-     "points": 29.9
+     "points": 33.0
     },
     {
      "for_delta": 0.1,
-     "points": 54.4
+     "points": 57.4
     },
     {
      "for_delta": 0.3,
-     "points": 78.9
+     "points": 81.9
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 0.7,
+    "prev_ppm_sum": 0.5882,
     "n": 3,
     "bounds": [
      0.6,
@@ -2642,22 +2642,13 @@
    "type": "driver",
    "team": "McLaren",
    "price": 26.6,
-   "season_points": 504.0,
+   "season_points": 519.0,
    "picked_pct": 9.0,
    "tier": "A",
    "last_delta": 0.0,
-   "last_points": 4.0,
+   "last_points": 15.0,
    "total_change": 0.2,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 15.0,
-     "price_before": 26.1,
-     "price_after": 26.0,
-     "delta": -0.1,
-     "ppm": 0.5747126436781609
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -2738,6 +2729,15 @@
      "price_after": 26.6,
      "delta": 0.0,
      "ppm": 0.15037593984962405
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 15.0,
+     "price_before": 26.6,
+     "price_after": 26.6,
+     "delta": 0.0,
+     "ppm": 0.5639097744360902
     }
    ],
    "price_series": [
@@ -2787,20 +2787,20 @@
    "needed": [
     {
      "for_delta": -0.1,
-     "points": 51.0
+     "points": 28.9
     },
     {
      "for_delta": 0.1,
-     "points": 74.9
+     "points": 52.8
     },
     {
      "for_delta": 0.3,
-     "points": 98.8
+     "points": 76.8
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": -0.1158,
+    "prev_ppm_sum": 0.7143,
     "n": 3,
     "bounds": [
      0.6,
@@ -2821,22 +2821,13 @@
    "type": "driver",
    "team": "Ferrari",
    "price": 25.5,
-   "season_points": 600.0,
+   "season_points": 608.0,
    "picked_pct": 18.0,
    "tier": "A",
    "last_delta": 0.0,
-   "last_points": 5.0,
+   "last_points": 8.0,
    "total_change": 1.2,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 17.0,
-     "price_before": 24.4,
-     "price_after": 24.7,
-     "delta": 0.3,
-     "ppm": 0.6967213114754098
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -2917,6 +2908,15 @@
      "price_after": 25.5,
      "delta": 0.0,
      "ppm": 0.19607843137254902
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 8.0,
+     "price_before": 25.5,
+     "price_after": 25.5,
+     "delta": 0.0,
+     "ppm": 0.3137254901960784
     }
    ],
    "price_series": [
@@ -2966,20 +2966,20 @@
    "needed": [
     {
      "for_delta": -0.1,
-     "points": 48.9
+     "points": 32.9
     },
     {
      "for_delta": 0.1,
-     "points": 71.9
+     "points": 55.9
     },
     {
      "for_delta": 0.3,
-     "points": 94.8
+     "points": 78.8
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": -0.1189,
+    "prev_ppm_sum": 0.5098,
     "n": 3,
     "bounds": [
      0.6,
@@ -3000,22 +3000,13 @@
    "type": "driver",
    "team": "Ferrari",
    "price": 24.8,
-   "season_points": 556.0,
+   "season_points": 563.0,
    "picked_pct": 25.0,
    "tier": "A",
    "last_delta": 0.0,
-   "last_points": 3.0,
+   "last_points": 7.0,
    "total_change": 1.0,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 46.0,
-     "price_before": 24.1,
-     "price_after": 24.4,
-     "delta": 0.3,
-     "ppm": 1.908713692946058
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -3096,6 +3087,15 @@
      "price_after": 24.8,
      "delta": 0.0,
      "ppm": 0.12096774193548386
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 7.0,
+     "price_before": 24.8,
+     "price_after": 24.8,
+     "delta": 0.0,
+     "ppm": 0.282258064516129
     }
    ],
    "price_series": [
@@ -3145,20 +3145,20 @@
    "needed": [
     {
      "for_delta": -0.1,
-     "points": 37.7
+     "points": 34.6
     },
     {
      "for_delta": 0.1,
-     "points": 60.0
+     "points": 57.0
     },
     {
      "for_delta": 0.3,
-     "points": 82.3
+     "points": 79.3
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 0.2816,
+    "prev_ppm_sum": 0.4032,
     "n": 3,
     "bounds": [
      0.6,
@@ -3179,22 +3179,13 @@
    "type": "driver",
    "team": "McLaren",
    "price": 23.1,
-   "season_points": 401.0,
+   "season_points": 422.0,
    "picked_pct": 9.0,
    "tier": "A",
    "last_delta": 0.0,
-   "last_points": 6.0,
+   "last_points": 21.0,
    "total_change": -0.6,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 11.0,
-     "price_before": 23.4,
-     "price_after": 23.3,
-     "delta": -0.1,
-     "ppm": 0.47008547008547014
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -3275,6 +3266,15 @@
      "price_after": 23.1,
      "delta": 0.0,
      "ppm": 0.2597402597402597
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 21.0,
+     "price_before": 23.1,
+     "price_after": 23.1,
+     "delta": 0.0,
+     "ppm": 0.9090909090909091
     }
    ],
    "price_series": [
@@ -3324,20 +3324,20 @@
    "needed": [
     {
      "for_delta": -0.1,
-     "points": 15.3
+     "points": 14.6
     },
     {
      "for_delta": 0.1,
-     "points": 36.1
+     "points": 35.4
     },
     {
      "for_delta": 0.3,
-     "points": 56.9
+     "points": 56.2
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 1.1369,
+    "prev_ppm_sum": 1.1688,
     "n": 3,
     "bounds": [
      0.6,
@@ -3358,22 +3358,13 @@
    "type": "driver",
    "team": "Red Bull Racing",
    "price": 16.9,
-   "season_points": 291.0,
+   "season_points": 288.0,
    "picked_pct": 29.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 10.0,
+   "last_points": -3.0,
    "total_change": 1.2,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 5.0,
-     "price_before": 16.3,
-     "price_after": 16.5,
-     "delta": 0.2,
-     "ppm": 0.3067484662576687
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -3454,6 +3445,15 @@
      "price_after": 16.9,
      "delta": 0.0,
      "ppm": 0.591715976331361
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": -3.0,
+     "price_before": 16.9,
+     "price_after": 16.9,
+     "delta": 0.0,
+     "ppm": -0.1775147928994083
     }
    ],
    "price_series": [
@@ -3503,20 +3503,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 13.3
+     "points": 23.4
     },
     {
      "for_delta": 0.2,
-     "points": 28.5
+     "points": 38.6
     },
     {
      "for_delta": 0.6,
-     "points": 43.8
+     "points": 53.8
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 1.0109,
+    "prev_ppm_sum": 0.4142,
     "n": 3,
     "bounds": [
      0.6,
@@ -3537,22 +3537,13 @@
    "type": "driver",
    "team": "Racing Bulls",
    "price": 12.1,
-   "season_points": 229.0,
+   "season_points": 226.0,
    "picked_pct": 29.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 1.0,
+   "last_points": -3.0,
    "total_change": 2.8,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 4.0,
-     "price_before": 9.9,
-     "price_after": 10.5,
-     "delta": 0.6,
-     "ppm": 0.40404040404040403
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -3633,6 +3624,15 @@
      "price_after": 12.1,
      "delta": 0.0,
      "ppm": 0.08264462809917356
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": -3.0,
+     "price_before": 12.1,
+     "price_after": 12.1,
+     "delta": 0.0,
+     "ppm": -0.24793388429752067
     }
    ],
    "price_series": [
@@ -3682,20 +3682,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 13.9
+     "points": 23.8
     },
     {
      "for_delta": 0.2,
-     "points": 24.8
+     "points": 34.7
     },
     {
      "for_delta": 0.6,
-     "points": 35.7
+     "points": 45.6
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 0.6518,
+    "prev_ppm_sum": -0.1653,
     "n": 3,
     "bounds": [
      0.6,
@@ -3723,15 +3723,6 @@
    "last_points": 0.0,
    "total_change": 0.8,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 7.0,
-     "price_before": 9.9,
-     "price_after": 10.1,
-     "delta": 0.2,
-     "ppm": 0.7070707070707071
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -3807,6 +3798,15 @@
     {
      "round": 13,
      "date": "2026-12-05",
+     "points": 0.0,
+     "price_before": 10.1,
+     "price_after": 10.1,
+     "delta": 0.0,
+     "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
      "points": 0.0,
      "price_before": 10.1,
      "price_after": 10.1,
@@ -3887,15 +3887,6 @@
    "total_change": 0.0,
    "rounds": [
     {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 0.0,
-     "price_before": 9.7,
-     "price_after": 9.7,
-     "delta": 0.0,
-     "ppm": 0.0
-    },
-    {
      "round": 5,
      "date": "2026-11-01",
      "points": 0.0,
@@ -3975,6 +3966,15 @@
      "price_after": 9.7,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 0.0,
+     "price_before": 9.7,
+     "price_after": 9.7,
+     "delta": 0.0,
+     "ppm": 0.0
     }
    ],
    "price_series": [
@@ -4034,22 +4034,13 @@
    "type": "driver",
    "team": "Alpine",
    "price": 9.6,
-   "season_points": 172.0,
+   "season_points": 176.0,
    "picked_pct": 21.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 0.0,
+   "last_points": 4.0,
    "total_change": -1.2,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 3.0,
-     "price_before": 10.2,
-     "price_after": 9.6,
-     "delta": -0.6,
-     "ppm": 0.29411764705882354
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -4130,6 +4121,15 @@
      "price_after": 9.6,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 4.0,
+     "price_before": 9.6,
+     "price_after": 9.6,
+     "delta": 0.0,
+     "ppm": 0.4166666666666667
     }
    ],
    "price_series": [
@@ -4179,20 +4179,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 18.3
+     "points": 13.3
     },
     {
      "for_delta": 0.2,
-     "points": 27.0
+     "points": 21.9
     },
     {
      "for_delta": 0.6,
-     "points": 35.6
+     "points": 30.6
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": -0.1111,
+    "prev_ppm_sum": 0.4167,
     "n": 3,
     "bounds": [
      0.6,
@@ -4213,22 +4213,13 @@
    "type": "driver",
    "team": "Williams",
    "price": 8.6,
-   "season_points": 156.0,
+   "season_points": 157.0,
    "picked_pct": 22.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 0.0,
+   "last_points": 1.0,
    "total_change": 0.8,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 3.0,
-     "price_before": 8.4,
-     "price_after": 8.2,
-     "delta": -0.2,
-     "ppm": 0.35714285714285715
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -4309,6 +4300,15 @@
      "price_after": 8.6,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 1.0,
+     "price_before": 8.6,
+     "price_after": 8.6,
+     "delta": 0.0,
+     "ppm": 0.11627906976744186
     }
    ],
    "price_series": [
@@ -4358,20 +4358,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 10.4
+     "points": 14.5
     },
     {
      "for_delta": 0.2,
-     "points": 18.1
+     "points": 22.2
     },
     {
      "for_delta": 0.6,
-     "points": 25.8
+     "points": 30.0
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 0.5952,
+    "prev_ppm_sum": 0.1163,
     "n": 3,
     "bounds": [
      0.6,
@@ -4392,22 +4392,13 @@
    "type": "driver",
    "team": "Alpine",
    "price": 8.2,
-   "season_points": 140.0,
+   "season_points": 142.0,
    "picked_pct": 20.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 0.0,
+   "last_points": 2.0,
    "total_change": -1.2,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": -18.0,
-     "price_before": 8.8,
-     "price_after": 8.2,
-     "delta": -0.6,
-     "ppm": -2.0454545454545454
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -4488,6 +4479,15 @@
      "price_after": 8.2,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 2.0,
+     "price_before": 8.2,
+     "price_after": 8.2,
+     "delta": 0.0,
+     "ppm": 0.24390243902439027
     }
    ],
    "price_series": [
@@ -4537,20 +4537,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 15.8
+     "points": 12.8
     },
     {
      "for_delta": 0.2,
-     "points": 23.2
+     "points": 20.1
     },
     {
      "for_delta": 0.6,
-     "points": 30.6
+     "points": 27.5
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": -0.1316,
+    "prev_ppm_sum": 0.2439,
     "n": 3,
     "bounds": [
      0.6,
@@ -4571,22 +4571,13 @@
    "type": "driver",
    "team": "Racing Bulls",
    "price": 8.2,
-   "season_points": 130.0,
+   "season_points": 110.0,
    "picked_pct": 43.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 2.0,
+   "last_points": -20.0,
    "total_change": -1.2,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 9.0,
-     "price_before": 10.0,
-     "price_after": 10.6,
-     "delta": 0.6,
-     "ppm": 0.9
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -4667,6 +4658,15 @@
      "price_after": 8.2,
      "delta": 0.0,
      "ppm": 0.24390243902439027
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": -20.0,
+     "price_before": 8.2,
+     "price_after": 8.2,
+     "delta": 0.0,
+     "ppm": -2.439024390243903
     }
    ],
    "price_series": [
@@ -4716,20 +4716,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 8.1
+     "points": 32.8
     },
     {
      "for_delta": 0.2,
-     "points": 15.5
+     "points": 40.1
     },
     {
      "for_delta": 0.6,
-     "points": 22.9
+     "points": 47.5
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 0.8121,
+    "prev_ppm_sum": -2.1951,
     "n": 3,
     "bounds": [
      0.6,
@@ -4750,22 +4750,13 @@
    "type": "driver",
    "team": "Audi",
    "price": 7.6,
-   "season_points": 125.0,
+   "season_points": 105.0,
    "picked_pct": 33.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 0.0,
+   "last_points": -20.0,
    "total_change": 0.0,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 17.0,
-     "price_before": 7.0,
-     "price_after": 6.4,
-     "delta": -0.6,
-     "ppm": 2.4285714285714284
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -4846,6 +4837,15 @@
      "price_after": 7.6,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": -20.0,
+     "price_before": 7.6,
+     "price_after": 7.6,
+     "delta": 0.0,
+     "ppm": -2.6315789473684212
     }
    ],
    "price_series": [
@@ -4895,20 +4895,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 5.0
+     "points": 33.7
     },
     {
      "for_delta": 0.2,
-     "points": 11.8
+     "points": 40.5
     },
     {
      "for_delta": 0.6,
-     "points": 18.7
+     "points": 47.4
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 1.1429,
+    "prev_ppm_sum": -2.6316,
     "n": 3,
     "bounds": [
      0.6,
@@ -4936,15 +4936,6 @@
    "last_points": 0.0,
    "total_change": 1.2,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 7.0,
-     "price_before": 6.6,
-     "price_after": 7.2,
-     "delta": 0.6,
-     "ppm": 1.0606060606060606
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -5025,6 +5016,15 @@
      "price_after": 7.2,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 0.0,
+     "price_before": 7.2,
+     "price_after": 7.2,
+     "delta": 0.0,
+     "ppm": 0.0
     }
    ],
    "price_series": [
@@ -5074,20 +5074,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 15.0
+     "points": 13.0
     },
     {
      "for_delta": 0.2,
-     "points": 21.5
+     "points": 19.4
     },
     {
      "for_delta": 0.6,
-     "points": 28.0
+     "points": 25.9
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": -0.2857,
+    "prev_ppm_sum": 0.0,
     "n": 3,
     "bounds": [
      0.6,
@@ -5186,6 +5186,15 @@
      "price_after": 6.6,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 0.0,
+     "price_before": 6.6,
+     "price_after": 6.6,
+     "delta": 0.0,
+     "ppm": 0.0
     }
    ],
    "price_series": [
@@ -5249,22 +5258,13 @@
    "type": "driver",
    "team": "Haas F1 Team",
    "price": 5.0,
-   "season_points": 83.0,
+   "season_points": 88.0,
    "picked_pct": 52.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 0.0,
+   "last_points": 5.0,
    "total_change": -0.8,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": -13.0,
-     "price_before": 6.4,
-     "price_after": 6.2,
-     "delta": -0.2,
-     "ppm": -2.03125
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -5345,6 +5345,15 @@
      "price_after": 5.0,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 5.0,
+     "price_before": 5.0,
+     "price_after": 5.0,
+     "delta": 0.0,
+     "ppm": 1.0
     }
    ],
    "price_series": [
@@ -5394,20 +5403,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 5.6
+     "points": 4.0
     },
     {
      "for_delta": 0.2,
-     "points": 10.1
+     "points": 8.5
     },
     {
      "for_delta": 0.6,
-     "points": 14.6
+     "points": 13.0
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 0.6818,
+    "prev_ppm_sum": 1.0,
     "n": 3,
     "bounds": [
      0.6,
@@ -5428,11 +5437,11 @@
    "type": "driver",
    "team": "Haas F1 Team",
    "price": 4.2,
-   "season_points": 3.0,
+   "season_points": 6.0,
    "picked_pct": 1.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 0.0,
+   "last_points": 3.0,
    "total_change": -1.8,
    "rounds": [
     {
@@ -5497,6 +5506,15 @@
      "price_after": 4.2,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 3.0,
+     "price_before": 4.2,
+     "price_after": 4.2,
+     "delta": 0.0,
+     "ppm": 0.7142857142857143
     }
    ],
    "price_series": [
@@ -5534,20 +5552,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": -10.8
+     "points": 4.6
     },
     {
      "for_delta": 0.2,
-     "points": -7.0
+     "points": 8.3
     },
     {
      "for_delta": 0.6,
-     "points": -3.3
+     "points": 12.1
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 4.375,
+    "prev_ppm_sum": 0.7143,
     "n": 3,
     "bounds": [
      0.6,
@@ -5568,22 +5586,13 @@
    "type": "driver",
    "team": "Aston Martin",
    "price": 3.6,
-   "season_points": 20.0,
+   "season_points": 23.0,
    "picked_pct": 10.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 0.0,
+   "last_points": 3.0,
    "total_change": -2.0,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 2.0,
-     "price_before": 5.4,
-     "price_after": 6.0,
-     "delta": 0.6,
-     "ppm": 0.37037037037037035
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -5664,6 +5673,15 @@
      "price_after": 3.6,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 3.0,
+     "price_before": 3.6,
+     "price_after": 3.6,
+     "delta": 0.0,
+     "ppm": 0.8333333333333333
     }
    ],
    "price_series": [
@@ -5713,20 +5731,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 22.8
+     "points": 3.5
     },
     {
      "for_delta": 0.2,
-     "points": 26.0
+     "points": 6.7
     },
     {
      "for_delta": 0.6,
-     "points": 29.2
+     "points": 10.0
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": -4.5238,
+    "prev_ppm_sum": 0.8333,
     "n": 3,
     "bounds": [
      0.6,
@@ -5754,15 +5772,6 @@
    "last_points": 0.0,
    "total_change": -2.0,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 7.0,
-     "price_before": 4.6,
-     "price_after": 4.0,
-     "delta": -0.6,
-     "ppm": 1.5217391304347827
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -5843,6 +5852,15 @@
      "price_after": 3.2,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 0.0,
+     "price_before": 3.2,
+     "price_after": 3.2,
+     "delta": 0.0,
+     "ppm": 0.0
     }
    ],
    "price_series": [
@@ -5892,20 +5910,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 0.7
+     "points": 5.8
     },
     {
      "for_delta": 0.2,
-     "points": 3.6
+     "points": 8.6
     },
     {
      "for_delta": 0.6,
-     "points": 6.5
+     "points": 11.5
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 1.5789,
+    "prev_ppm_sum": 0.0,
     "n": 3,
     "bounds": [
      0.6,
@@ -5926,22 +5944,13 @@
    "type": "driver",
    "team": "Aston Martin",
    "price": 3.0,
-   "season_points": -181.0,
+   "season_points": -179.0,
    "picked_pct": 4.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 0.0,
+   "last_points": 2.0,
    "total_change": 0.0,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 12.0,
-     "price_before": 3.0,
-     "price_after": 3.0,
-     "delta": 0.0,
-     "ppm": 4.0
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -6022,6 +6031,15 @@
      "price_after": 3.0,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 2.0,
+     "price_before": 3.0,
+     "price_after": 3.0,
+     "delta": 0.0,
+     "ppm": 0.6666666666666666
     }
    ],
    "price_series": [
@@ -6047,20 +6065,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 4.4
+     "points": 3.4
     },
     {
      "for_delta": 0.2,
-     "points": 7.1
+     "points": 6.1
     },
     {
      "for_delta": 0.6,
-     "points": 9.8
+     "points": 8.8
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 0.3333,
+    "prev_ppm_sum": 0.6667,
     "n": 3,
     "bounds": [
      0.6,
@@ -6081,22 +6099,13 @@
    "type": "driver",
    "team": "Cadillac",
    "price": 3.0,
-   "season_points": -131.0,
+   "season_points": -151.0,
    "picked_pct": 19.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 0.0,
+   "last_points": -20.0,
    "total_change": 0.0,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": -19.0,
-     "price_before": 3.0,
-     "price_after": 3.0,
-     "delta": 0.0,
-     "ppm": -6.333333333333333
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -6177,6 +6186,15 @@
      "price_after": 3.0,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": -20.0,
+     "price_before": 3.0,
+     "price_after": 3.0,
+     "delta": 0.0,
+     "ppm": -6.666666666666667
     }
    ],
    "price_series": [
@@ -6202,20 +6220,20 @@
    "needed": [
     {
      "for_delta": -0.2,
-     "points": 1.4
+     "points": 25.4
     },
     {
      "for_delta": 0.2,
-     "points": 4.1
+     "points": 28.1
     },
     {
      "for_delta": 0.6,
-     "points": 6.8
+     "points": 30.8
     }
    ],
    "rules_source": "assumed",
    "calc": {
-    "prev_ppm_sum": 1.3333,
+    "prev_ppm_sum": -6.6667,
     "n": 3,
     "bounds": [
      0.6,
@@ -6236,22 +6254,13 @@
    "type": "driver",
    "team": "Cadillac",
    "price": 3.0,
-   "season_points": 32.0,
+   "season_points": 35.0,
    "picked_pct": 21.0,
    "tier": "B",
    "last_delta": 0.0,
-   "last_points": 0.0,
+   "last_points": 3.0,
    "total_change": 0.0,
    "rounds": [
-    {
-     "round": 4,
-     "date": "2026-10-26",
-     "points": 0.0,
-     "price_before": 3.6,
-     "price_after": 3.0,
-     "delta": -0.6,
-     "ppm": 0.0
-    },
     {
      "round": 5,
      "date": "2026-11-01",
@@ -6332,6 +6341,15 @@
      "price_after": 3.0,
      "delta": 0.0,
      "ppm": 0.0
+    },
+    {
+     "round": 14,
+     "date": "2026-12-06",
+     "points": 3.0,
+     "price_before": 3.0,
+     "price_after": 3.0,
+     "delta": 0.0,
+     "ppm": 1.0
     }
    ],
    "price_series": [
